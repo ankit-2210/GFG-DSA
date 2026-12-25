@@ -1,0 +1,40 @@
+class Solution{
+    public ArrayList<Integer> mergeNsort(int[] arr1, int[] arr2){
+        int n=arr1.length;
+        int m=arr2.length;
+        
+        Arrays.sort(arr1);
+        Arrays.sort(arr2);
+        
+        ArrayList<Integer> res=new ArrayList<>();
+        int i=0, j=0;
+        while(i<n && j<m){
+            if(arr1[i]<arr2[j]){
+                res.add(arr1[i]);
+                i++;
+            }
+            else if(arr1[i] == arr2[j]){
+                res.add(arr1[i]);
+                i++;
+                j++;
+            }
+            else{
+                res.add(arr2[j]);
+                j++;
+            }
+        }
+        
+        while(i<n){
+            res.add(arr1[i]);
+            i++;
+        }
+        while(j<m){
+            res.add(arr2[j]);
+            j++;
+        }
+        
+        return res;
+        
+        
+    }
+}
