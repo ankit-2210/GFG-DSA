@@ -1,0 +1,10 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/numbers-with-same-first-and-last-digit4228/1?source=explore">Numbers with Same Corner Digits</a></h2><h3>Difficulty Level : Difficulty: Easy</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given a range of numbers starting with integer L and ending at R, count the numbers which have same first and last digits.</span></p>
+<p><strong><span style="font-size: 18px;">Examples :&nbsp;</span></strong></p>
+<pre><strong><span style="font-size: 18px;">Input: </span></strong><span style="font-size: 18px;">l = 7, r</span><span style="font-size: 18px;"> = 68</span>
+<span style="font-size: 18px;"><strong><span style="font-size: 18px;">Output:</span> </strong></span><span style="font-size: 18px;">9</span>
+<span style="font-size: 18px;"><strong>Explanation: </strong>Range numbers with the same first and last digits are[7, 8, 9, 11, 22, 33, 44 ,55, 66].</span>
+</pre>
+<pre><strong><span style="font-size: 18px;">Input: </span></strong><span style="font-size: 18px;">l = 5</span><span style="font-size: 18px;">, <span style="font-size: 14pt;">r</span></span><span style="font-size: 18px;"><span style="font-size: 14pt;"> </span>= 40</span>
+<strong><span style="font-size: 18px;">Output:</span> </strong><span style="font-size: 18px;">8</span>
+<strong><span style="font-size: 18px;">Explanation: </span></strong><span style="font-size: 18px;">Range Numbers with the same first and last digits are[5, 6, 7, 8, 9, 11, 22, 33, 44].</span>
+</pre></div><p><span style=font-size:18px><strong>Company Tags : </strong><br><code>Amazon</code>&nbsp;<br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Number Theory</code>&nbsp;<code>Mathematics</code>&nbsp;
